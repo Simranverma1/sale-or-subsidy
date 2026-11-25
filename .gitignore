@@ -1,0 +1,11 @@
+# Python virtual environment (rebuilt from requirements.txt)
+.venv/
+
+# Data (too large, and owned by Dunnhumby; rebuilt by the scripts)
+data/raw/
+*.duckdb
+*.duckdb.wal
+
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
