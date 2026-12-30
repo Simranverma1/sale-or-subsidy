@@ -9,3 +9,7 @@ data/raw/
 # Python and Jupyter caches
 __pycache__/
 .ipynb_checkpoints/
+
+CLAUDE.md
+docs/
+.claude/

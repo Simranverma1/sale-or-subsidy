@@ -242,7 +242,7 @@ Every script is idempotent: rerunning it rebuilds its outputs from scratch.
 | Python | pandas, NumPy, statsmodels, SciPy, matplotlib, seaborn |
 | Statistics | Difference-in-differences, fixed-effects regression, matching, bootstrapped confidence intervals, placebo tests |
 | BI | Power BI (DAX, Power Query) |
-| Workflow | Git, GitHub, VS Code, Jupyter, Claude Code |
+| Workflow | Git, GitHub, VS Code, Jupyter|
  
 ---
  
